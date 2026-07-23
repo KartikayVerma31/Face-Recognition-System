@@ -1,0 +1,4 @@
+opencv-python>=4.8,<5
+# Prebuilt Windows distribution; it exposes the standard `dlib` Python module.
+dlib-bin>=20.0.1,<21
+numpy>=1.24,<3
